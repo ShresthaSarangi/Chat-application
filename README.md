@@ -80,3 +80,14 @@ The application uses Django for handling the web pages and database operations, 
 ## Author
 
 **Shrestha Sarangi**
+
+## 📸 Screenshots
+
+### Front Page
+
+<img width="1913" height="941" alt="front_page png" src="https://github.com/user-attachments/assets/bee56c35-e772-44c6-b2ec-6ddf10386412" />
+
+
+## Chat Room
+
+<img width="1894" height="948" alt="chat png" src="https://github.com/user-attachments/assets/fb6d0d80-adf5-4e90-ad13-7f3f69ddd79e" />
